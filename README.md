@@ -1,6 +1,6 @@
 # Computer Fundamentals and Introduction to Programming in Java
 
-Java code examples for the undergraduate **Computer Fundamentals and Introduction to Programming (Bilgisayar ve Programlamaya Giriş)** course at Giresun University. Each `BolumNN/src` folder holds chapter NN of the course and contains the code shown on that chapter's slides and study questions as small runnable programs. Class, method and variable names follow the slides, so each program's output can be compared directly with the slide examples.
+Java code examples for the undergraduate **Computer Fundamentals and Introduction to Programming (Bilgisayar ve Programlamaya Giriş)** course at Giresun University. An English edition, with English names, comments and output, is [computer-programming-java-en](https://github.com/sercankulcu/computer-programming-java-en). Each `BolumNN/src` folder holds chapter NN of the course and contains the code shown on that chapter's slides and study questions as small runnable programs. Class, method and variable names follow the slides, so each program's output can be compared directly with the slide examples.
 
 Course page and slides: <https://sercankulcu.github.io/teaching/computer-and-introduction-to-programming>
 
